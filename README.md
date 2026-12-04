@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**மருந்தோமற்று ஊன்ஓம்பும் வாழ்க்கை பெருந்தகைமை**  
-> **பீடழிய வந்த இடத்து.**" — *குறள் 968*
+> "**பெண்ணேவல் செய்தொழுகும் ஆண்மையின் நாணுடைப்**  
+> **பெண்ணே பெருமை உடைத்து.**" — *குறள் 907*
 
 </div>
 
 **பொருள்:**  
-சாகாமலே இருக்க மருந்து கிடையாது. அப்படி இருக்கும்போது உயிரைவிட நிலையான மானத்தைப் போற்றாமல், வாழ்க்கை மேம்பாட்டுக்காக ஒருவர், தமது பெருமையைக் குறைத்துக் கொள்வது இழிவான செயலாகும்.
+ஒரு பெண்ணின் காலைச் சுற்றிக் கொண்டு கிடைக்கும் ஒருவனின் ஆண்மையைக் காட்டிலும், மான உணர்வுள்ள ஒருத்தியின் பெண்மையே பெருமைக்குரியதாகும்.
 
 **Meaning (English):**  
-For the high-born to keep their body in life when their honour is gone will certainly not prove a remedy against death.
+Even shame faced womanhood is more to be esteemed than the shameless manhood that performs the behests of a wife.
 
 
 ## 

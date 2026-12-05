@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**பெண்ணேவல் செய்தொழுகும் ஆண்மையின் நாணுடைப்**  
-> **பெண்ணே பெருமை உடைத்து.**" — *குறள் 907*
+> "**அடக்கம் அமரருள் உய்க்கும் அடங்காமை**  
+> **ஆரிருள் உய்த்து விடும்.**" — *குறள் 121*
 
 </div>
 
 **பொருள்:**  
-ஒரு பெண்ணின் காலைச் சுற்றிக் கொண்டு கிடைக்கும் ஒருவனின் ஆண்மையைக் காட்டிலும், மான உணர்வுள்ள ஒருத்தியின் பெண்மையே பெருமைக்குரியதாகும்.
+அடக்கம் அழியாத புகழைக் கொடுக்கும். அடங்காமை வாழ்வையே இருளாக்கி விடும்.
 
 **Meaning (English):**  
-Even shame faced womanhood is more to be esteemed than the shameless manhood that performs the behests of a wife.
+Self-control will place (a man) among the Gods; the want of it will drive (him) into the thickest darkness (of hell).
 
 
 ## 

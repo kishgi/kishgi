@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**அடக்கம் அமரருள் உய்க்கும் அடங்காமை**  
-> **ஆரிருள் உய்த்து விடும்.**" — *குறள் 121*
+> "**சுற்றத்தால் சுற்றப் படஒழுகல் செல்வந்தான்**  
+> **பெற்றத்தால் பெற்ற பயன்.**" — *குறள் 524*
 
 </div>
 
 **பொருள்:**  
-அடக்கம் அழியாத புகழைக் கொடுக்கும். அடங்காமை வாழ்வையே இருளாக்கி விடும்.
+தன் இனத்தார், அன்புடன் தன்னைச் சூழ்ந்து நிற்க வாழும் வாழ்க்கையே ஒருவன் பெற்ற செல்வத்தினால் கிடைத்திடும் பயனாகும்.
 
 **Meaning (English):**  
-Self-control will place (a man) among the Gods; the want of it will drive (him) into the thickest darkness (of hell).
+To live surrounded by relatives, is the advantage to be derived from the acquisition of wealth.
 
 
 ## 

@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**சுற்றத்தால் சுற்றப் படஒழுகல் செல்வந்தான்**  
-> **பெற்றத்தால் பெற்ற பயன்.**" — *குறள் 524*
+> "**மடியிலா மன்னவன் எய்தும் அடியளந்தான்**  
+> **தாஅய தெல்லாம் ஒருங்கு.**" — *குறள் 610*
 
 </div>
 
 **பொருள்:**  
-தன் இனத்தார், அன்புடன் தன்னைச் சூழ்ந்து நிற்க வாழும் வாழ்க்கையே ஒருவன் பெற்ற செல்வத்தினால் கிடைத்திடும் பயனாகும்.
+சோம்பல் இல்லாதவர் அடையும் பயன், சோர்வில்லாத ஒரு மன்னன், அவன் சென்ற இடமனைத்தையும் தனது காலடி எல்லைக்குள் கொண்டு வந்ததைப் போன்றதாகும்.
 
 **Meaning (English):**  
-To live surrounded by relatives, is the advantage to be derived from the acquisition of wealth.
+The king who never gives way to idleness will obtain entire possession of (the whole earth) passed over by him who measured (the worlds) with His foot.
 
 
 ## 

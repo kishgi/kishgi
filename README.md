@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**மடியிலா மன்னவன் எய்தும் அடியளந்தான்**  
-> **தாஅய தெல்லாம் ஒருங்கு.**" — *குறள் 610*
+> "**ஆற்றுவார் ஆற்றல் பணிதல் அதுசான்றோர்**  
+> **மாற்றாரை மாற்றும் படை.**" — *குறள் 985*
 
 </div>
 
 **பொருள்:**  
-சோம்பல் இல்லாதவர் அடையும் பயன், சோர்வில்லாத ஒரு மன்னன், அவன் சென்ற இடமனைத்தையும் தனது காலடி எல்லைக்குள் கொண்டு வந்ததைப் போன்றதாகும்.
+ஆணவமின்றிப் பணிவுடன் நடத்தலே, ஆற்றலாளரின் ஆற்றல் என்பதால் அதுவே பகைமையை மாற்றுகின்ற படையாகச் சான்றோர்க்கு அமைவதாகும்.
 
 **Meaning (English):**  
-The king who never gives way to idleness will obtain entire possession of (the whole earth) passed over by him who measured (the worlds) with His foot.
+Stooping (to inferiors) is the strength of those who can accomplish (an undertaking); and that is the weapon with which the great avert their foes.
 
 
 ## 

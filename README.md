@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**ஆற்றுவார் ஆற்றல் பணிதல் அதுசான்றோர்**  
-> **மாற்றாரை மாற்றும் படை.**" — *குறள் 985*
+> "**கண்ணோட் டம் இல்லவர் கண்ணிலர் கண்ணுடையார்**  
+> **கண்ணோட்டம் இன்மையும் இல்.**" — *குறள் 577*
 
 </div>
 
 **பொருள்:**  
-ஆணவமின்றிப் பணிவுடன் நடத்தலே, ஆற்றலாளரின் ஆற்றல் என்பதால் அதுவே பகைமையை மாற்றுகின்ற படையாகச் சான்றோர்க்கு அமைவதாகும்.
+கருணை மனம் கொண்டவர்க்கு இருப்பதே கண்கள் எனப்படும்; கருணையற்றோர் கண்ணற்றோர் என்றே கருதப்படுவார்கள்.
 
 **Meaning (English):**  
-Stooping (to inferiors) is the strength of those who can accomplish (an undertaking); and that is the weapon with which the great avert their foes.
+Men without kind looks are men without eyes; those who (really) have eyes are also not devoid of kind looks.
 
 
 ## 

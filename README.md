@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**கண்ணோட் டம் இல்லவர் கண்ணிலர் கண்ணுடையார்**  
-> **கண்ணோட்டம் இன்மையும் இல்.**" — *குறள் 577*
+> "**உருளாயம் ஓவாது கூறின் பொருளாயம்**  
+> **போஒய்ப் புறமே படும்.**" — *குறள் 933*
 
 </div>
 
 **பொருள்:**  
-கருணை மனம் கொண்டவர்க்கு இருப்பதே கண்கள் எனப்படும்; கருணையற்றோர் கண்ணற்றோர் என்றே கருதப்படுவார்கள்.
+பணயம் வைத்து இடைவிடாமல் சூதாடுவதை ஒருவன் பழக்கமாகவே கொள்வானேயானால் அவன் செல்வமும் அந்தச் செல்வத்தை ஈ.ட்டும் வழிமுறையும் அவனைவிட்டு நீங்கிவிடும்.
 
 **Meaning (English):**  
-Men without kind looks are men without eyes; those who (really) have eyes are also not devoid of kind looks.
+If the king is incessantly addicted to the rolling dice in the hope of gain, his wealth and the resources thereof will take their departure and fall into other’s hands.
 
 
 ## 

@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**உருளாயம் ஓவாது கூறின் பொருளாயம்**  
-> **போஒய்ப் புறமே படும்.**" — *குறள் 933*
+> "**அன்பின் வழியது உயிர்நிலை அஃதிலார்க்கு**  
+> **என்புதோல் போர்த்த உடம்பு.**" — *குறள் 80*
 
 </div>
 
 **பொருள்:**  
-பணயம் வைத்து இடைவிடாமல் சூதாடுவதை ஒருவன் பழக்கமாகவே கொள்வானேயானால் அவன் செல்வமும் அந்தச் செல்வத்தை ஈ.ட்டும் வழிமுறையும் அவனைவிட்டு நீங்கிவிடும்.
+அன்புநெஞ்சத்தின் வழியில் இயங்குவதே உயிருள்ள உடலாகும்; இல்லையேல், அது எலும்பைத் தோல் போர்த்திய வெறும் உடலேயாகும்.
 
 **Meaning (English):**  
-If the king is incessantly addicted to the rolling dice in the hope of gain, his wealth and the resources thereof will take their departure and fall into other’s hands.
+That body alone which is inspired with love contains a living soul: if void of it, (the body) is bone overlaid with skin.
 
 
 ## 

@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**அன்பின் வழியது உயிர்நிலை அஃதிலார்க்கு**  
-> **என்புதோல் போர்த்த உடம்பு.**" — *குறள் 80*
+> "**ஏரினும் நன்றால் எருவிடுதல் கட்டபின்**  
+> **நீரினும் நன்றதன் காப்பு.**" — *குறள் 1038*
 
 </div>
 
 **பொருள்:**  
-அன்புநெஞ்சத்தின் வழியில் இயங்குவதே உயிருள்ள உடலாகும்; இல்லையேல், அது எலும்பைத் தோல் போர்த்திய வெறும் உடலேயாகும்.
+உழுவதைக் காட்டிலும் உரம் இடுதல் நல்லது; களை எடுப்பதும், நீர் பாய்ச்சுவதும் மிகவும் நல்லது; அதைவிட நல்லது அந்தப் பயிரைப் பாதுகாப்பது.
 
 **Meaning (English):**  
-That body alone which is inspired with love contains a living soul: if void of it, (the body) is bone overlaid with skin.
+Manuring is better than ploughing; after weeding, watching is better than watering (it).
 
 
 ## 

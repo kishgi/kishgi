@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**இமையாரின் வாழினும் பாடிலரே இல்லாள்**  
-> **அமையார்தோள் அஞ்சு பவர்.**" — *குறள் 906*
+> "**ஒழுக்கத்தின் ஒல்கார் உரவோர் இழுக்கத்தின்**  
+> **ஏதம் படுபாக் கறிந்து.**" — *குறள் 136*
 
 </div>
 
 **பொருள்:**  
-அறிவும் பண்பும் இல்லாத மனைவி, அழகாக இருக்கிறாள் என்பதற்காக மட்டும் அவளுக்கு அடங்கி நடப்பவர்கள், தங்களைத் தேவாம்சம் படைத்தவர்கள் என்று கற்பனையாகக் காட்டிக் கொண்டாலும் அவர்களுக்கு உண்மையில் எந்தப் பெருமையும் கிடையாது.
+மன உறுதி கொண்டவர்கள் ஒழுக்கம் தவறுவதால் ஏற்படும் இழிவை உணர்ந்திருப்பதால், நல்லொழுக்கம் குன்றிடுமளவிற்கு நடக்க மாட்டார்கள்.
 
 **Meaning (English):**  
-They that fear the bamboo-like shoulders of their wives will be destitute of manliness though they may flourish like the Gods.
+Those firm in mind will not slacken in their observance of the proprieties of life, knowing, as they do, the misery that flows from the transgression from them.
 
 
 ## 

@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**ஒழுக்கத்தின் ஒல்கார் உரவோர் இழுக்கத்தின்**  
-> **ஏதம் படுபாக் கறிந்து.**" — *குறள் 136*
+> "**அடுக்கிய கோடி பெறினும் குடிப்பிறந்தார்**  
+> **குன்றுவ செய்தல் இலர்.**" — *குறள் 954*
 
 </div>
 
 **பொருள்:**  
-மன உறுதி கொண்டவர்கள் ஒழுக்கம் தவறுவதால் ஏற்படும் இழிவை உணர்ந்திருப்பதால், நல்லொழுக்கம் குன்றிடுமளவிற்கு நடக்க மாட்டார்கள்.
+பலகோடிப் பொருள்களை அடுக்கிக் கொடுத்தாலும் சிறந்த குடியில் பிறந்தவர்கள் அந்தச் சிறப்புக் கெடுவதற்கான செயல்களுக்கு இடம் தரமாட்டார்கள்.
 
 **Meaning (English):**  
-Those firm in mind will not slacken in their observance of the proprieties of life, knowing, as they do, the misery that flows from the transgression from them.
+Though blessed with immense wealth, the noble will never do anything unbecoming.
 
 
 ## 

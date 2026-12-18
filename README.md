@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**அடுக்கிய கோடி பெறினும் குடிப்பிறந்தார்**  
-> **குன்றுவ செய்தல் இலர்.**" — *குறள் 954*
+> "**இனைத்துணைத் தென்பதொன் றில்லை விருந்தின்**  
+> **துணைத்துணை வேள்விப் பயன்.**" — *குறள் 87*
 
 </div>
 
 **பொருள்:**  
-பலகோடிப் பொருள்களை அடுக்கிக் கொடுத்தாலும் சிறந்த குடியில் பிறந்தவர்கள் அந்தச் சிறப்புக் கெடுவதற்கான செயல்களுக்கு இடம் தரமாட்டார்கள்.
+விருந்தினராக வந்தவரின் சிறப்பை எண்ணிப் பார்த்து விருந்தோம்பலை ஒரு வேள்வியாகவே கருதலாம்.
 
 **Meaning (English):**  
-Though blessed with immense wealth, the noble will never do anything unbecoming.
+The advantages of benevolence cannot be measured; the measure (of the virtue) of the guests (entertained) is the only measure.
 
 
 ## 

@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**இனைத்துணைத் தென்பதொன் றில்லை விருந்தின்**  
-> **துணைத்துணை வேள்விப் பயன்.**" — *குறள் 87*
+> "**அலரெழ ஆருயிர் நிற்கும் அதனைப்**  
+> **பலரறியார் பாக்கியத் தால்.**" — *குறள் 1141*
 
 </div>
 
 **பொருள்:**  
-விருந்தினராக வந்தவரின் சிறப்பை எண்ணிப் பார்த்து விருந்தோம்பலை ஒரு வேள்வியாகவே கருதலாம்.
+எம் காதலைப் பற்றிப் பழிதூற்றிப் பேசுவதால் அதுவே எம் காதல் கைகூட வாய்ப்பாக அமையும் என்ற நம்பிக்கையில் எம் உயிர் போகாமல் இருக்கிறது என்பதை ஊரார் அறிய மாட்டார்கள்.
 
 **Meaning (English):**  
-The advantages of benevolence cannot be measured; the measure (of the virtue) of the guests (entertained) is the only measure.
+My precious life is saved by the raise of rumour, and this, to my good luck no others are aware of.
 
 
 ## 

@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**அலரெழ ஆருயிர் நிற்கும் அதனைப்**  
-> **பலரறியார் பாக்கியத் தால்.**" — *குறள் 1141*
+> "**தூஉய்மை என்பது அவாவின்மை மற்றது**  
+> **வாஅய்மை வேண்ட வரும்.**" — *குறள் 364*
 
 </div>
 
 **பொருள்:**  
-எம் காதலைப் பற்றிப் பழிதூற்றிப் பேசுவதால் அதுவே எம் காதல் கைகூட வாய்ப்பாக அமையும் என்ற நம்பிக்கையில் எம் உயிர் போகாமல் இருக்கிறது என்பதை ஊரார் அறிய மாட்டார்கள்.
+தூய்மை என்பது பேராசையற்ற தன்மையாகும். அத்தூய்மை வாய்மையை நாடுவோர்க்கே வாய்க்கும்.
 
 **Meaning (English):**  
-My precious life is saved by the raise of rumour, and this, to my good luck no others are aware of.
+Purity (of mind) consists in freedom from desire; and that (freedom from desire) is the fruit of the love of truth.
 
 
 ## 

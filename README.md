@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**தூஉய்மை என்பது அவாவின்மை மற்றது**  
-> **வாஅய்மை வேண்ட வரும்.**" — *குறள் 364*
+> "**அற்றார்க்கொன்று ஆற்றாதான் செல்வம் மிகநலம்**  
+> **பெற்றாள் தமியள்மூத் தற்று.**" — *குறள் 1007*
 
 </div>
 
 **பொருள்:**  
-தூய்மை என்பது பேராசையற்ற தன்மையாகும். அத்தூய்மை வாய்மையை நாடுவோர்க்கே வாய்க்கும்.
+வறியவர்க்கு எதுவும் வழங்கி உதவாதவனுடைய செல்வம், மிகுந்த அழகியொருத்தி, தன்னந்தனியாகவே இருந்து முதுமையடைவதைப் போன்றது.
 
 **Meaning (English):**  
-Purity (of mind) consists in freedom from desire; and that (freedom from desire) is the fruit of the love of truth.
+The wealth of him who never bestows anything on the destitute is like a woman of beauty growing old without a husband.
 
 
 ## 

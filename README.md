@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**அற்றார்க்கொன்று ஆற்றாதான் செல்வம் மிகநலம்**  
-> **பெற்றாள் தமியள்மூத் தற்று.**" — *குறள் 1007*
+> "**அறுவாய் நிறைந்த அவிர்மதிக்குப் போல**  
+> **மறுவுண்டோ மாதர் முகத்து.**" — *குறள் 1117*
 
 </div>
 
 **பொருள்:**  
-வறியவர்க்கு எதுவும் வழங்கி உதவாதவனுடைய செல்வம், மிகுந்த அழகியொருத்தி, தன்னந்தனியாகவே இருந்து முதுமையடைவதைப் போன்றது.
+தேய்ந்தும், வளர்ந்தும் ஒளிபொழியும் நிலவில் உள்ள சிறுகளங்கம்கூட, இந்த மங்கை நல்லாள் முகத்தில் கிடையாதே!.
 
 **Meaning (English):**  
-The wealth of him who never bestows anything on the destitute is like a woman of beauty growing old without a husband.
+Could there be spots in the face of this maid like those in the bright full moon ?
 
 
 ## 

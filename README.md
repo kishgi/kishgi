@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**அறுவாய் நிறைந்த அவிர்மதிக்குப் போல**  
-> **மறுவுண்டோ மாதர் முகத்து.**" — *குறள் 1117*
+> "**மனத்தது மாசாக மாண்டார் நீராடி**  
+> **மறைந்தொழுகு மாந்தர் பலர்.**" — *குறள் 278*
 
 </div>
 
 **பொருள்:**  
-தேய்ந்தும், வளர்ந்தும் ஒளிபொழியும் நிலவில் உள்ள சிறுகளங்கம்கூட, இந்த மங்கை நல்லாள் முகத்தில் கிடையாதே!.
+நீருக்குள் மூழ்கியோர் தம்மை மறைத்துக் கொள்வது போல, மாண்புடையோர் எனும் பெயருக்குள் தம்மை மறைத்துக்கொண்டு மனத்தில் மாசுடையோர் பலர் உலவுகின்றனர்.
 
 **Meaning (English):**  
-Could there be spots in the face of this maid like those in the bright full moon ?
+There are many men of masked conduct, who perform their ablutions, and (make a show) of greatness, while their mind is defiled (with guilt).
 
 
 ## 

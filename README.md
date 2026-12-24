@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**மனத்தது மாசாக மாண்டார் நீராடி**  
-> **மறைந்தொழுகு மாந்தர் பலர்.**" — *குறள் 278*
+> "**துஞ்சுங்கால் தோள்மேலர் ஆகி விழிக்குங்கால்**  
+> **நெஞ்சத்தர் ஆவர் விரைந்து.**" — *குறள் 1218*
 
 </div>
 
 **பொருள்:**  
-நீருக்குள் மூழ்கியோர் தம்மை மறைத்துக் கொள்வது போல, மாண்புடையோர் எனும் பெயருக்குள் தம்மை மறைத்துக்கொண்டு மனத்தில் மாசுடையோர் பலர் உலவுகின்றனர்.
+தூக்கத்தில் கனவில் வந்து என் தோள் மீது சாய்ந்து இன்பம் தந்தவர், விழித்தபோது எங்கும் போய் விடவில்லை; என் நெஞ்சில் தாவி அமர்ந்து கொண்டார்.
 
 **Meaning (English):**  
-There are many men of masked conduct, who perform their ablutions, and (make a show) of greatness, while their mind is defiled (with guilt).
+When I am asleep he rests on my shoulders, (but) when I awake he hastens into my soul.
 
 
 ## 

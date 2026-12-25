@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**துஞ்சுங்கால் தோள்மேலர் ஆகி விழிக்குங்கால்**  
-> **நெஞ்சத்தர் ஆவர் விரைந்து.**" — *குறள் 1218*
+> "**திறனல்ல தற்பிறர் செய்யினும் நோநொந்து**  
+> **அறனல்ல செய்யாமை நன்று.**" — *குறள் 157*
 
 </div>
 
 **பொருள்:**  
-தூக்கத்தில் கனவில் வந்து என் தோள் மீது சாய்ந்து இன்பம் தந்தவர், விழித்தபோது எங்கும் போய் விடவில்லை; என் நெஞ்சில் தாவி அமர்ந்து கொண்டார்.
+பிறர் செய்திடும் இழிவான காரியங்களுக்காகத் துன்பமுற்று வருந்தி, பதிலுக்கு அதே காரியங்களைச் செய்து பழி வாங்காமலிருப்பதுதான் சிறந்த பண்பாகும்.
 
 **Meaning (English):**  
-When I am asleep he rests on my shoulders, (but) when I awake he hastens into my soul.
+Though others inflict injuries on you, yet compassionating the evil (that will come upon them) it will be well not to do them anything contrary to virtue.
 
 
 ## 

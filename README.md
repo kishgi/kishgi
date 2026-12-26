@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**திறனல்ல தற்பிறர் செய்யினும் நோநொந்து**  
-> **அறனல்ல செய்யாமை நன்று.**" — *குறள் 157*
+> "**பகையகத்துப் பேடிகை ஒள்வாள் அவையகத்து**  
+> **அஞ்சு மவன்கற்ற நூல்.**" — *குறள் 727*
 
 </div>
 
 **பொருள்:**  
-பிறர் செய்திடும் இழிவான காரியங்களுக்காகத் துன்பமுற்று வருந்தி, பதிலுக்கு அதே காரியங்களைச் செய்து பழி வாங்காமலிருப்பதுதான் சிறந்த பண்பாகும்.
+அவை நடுவில் பேசப் பயப்படுகிறவன், என்னதான் அரிய நூல்களைப் படித்திருந்தாலும் அந்த நூல்கள் அனைத்தும் போர்க்களத்தில் ஒரு பேடியின் கையில் உள்ள கூர்மையான வாளைப் போலவே பயனற்றவைகளாகி விடும்.
 
 **Meaning (English):**  
-Though others inflict injuries on you, yet compassionating the evil (that will come upon them) it will be well not to do them anything contrary to virtue.
+The learning of him who is diffident before an assembly is like the shining sword of an hermaphrodite in the presence of his foes.
 
 
 ## 

@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**பகையகத்துப் பேடிகை ஒள்வாள் அவையகத்து**  
-> **அஞ்சு மவன்கற்ற நூல்.**" — *குறள் 727*
+> "**எழுதுங்கால் கோல்காணாக் கண்ணேபோல் கொண்கன்**  
+> **பழிகாணேன் கண்ட இடத்து.**" — *குறள் 1285*
 
 </div>
 
 **பொருள்:**  
-அவை நடுவில் பேசப் பயப்படுகிறவன், என்னதான் அரிய நூல்களைப் படித்திருந்தாலும் அந்த நூல்கள் அனைத்தும் போர்க்களத்தில் ஒரு பேடியின் கையில் உள்ள கூர்மையான வாளைப் போலவே பயனற்றவைகளாகி விடும்.
+கண்ணில் மை தீட்டிக் கொள்ளும் பொழுது அந்த மை தீட்டும். கோலைக் காணாதது போலவே, காதலனைக் காணும்பொழுது அவன் என்னைப் பிரிந்து சென்ற குற்றத்தை மறந்து விடுகிறேன்.
 
 **Meaning (English):**  
-The learning of him who is diffident before an assembly is like the shining sword of an hermaphrodite in the presence of his foes.
+Like the eyes which see not the pencil that paints it, I cannot see my husband’s fault (just) when I meet him.
 
 
 ## 

@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**எழுதுங்கால் கோல்காணாக் கண்ணேபோல் கொண்கன்**  
-> **பழிகாணேன் கண்ட இடத்து.**" — *குறள் 1285*
+> "**சலத்தால் பொருள்செய்தே மார்த்தல் பசுமண்**  
+> **கலத்துள்நீர் பெய்திரீஇ யற்று.**" — *குறள் 660*
 
 </div>
 
 **பொருள்:**  
-கண்ணில் மை தீட்டிக் கொள்ளும் பொழுது அந்த மை தீட்டும். கோலைக் காணாதது போலவே, காதலனைக் காணும்பொழுது அவன் என்னைப் பிரிந்து சென்ற குற்றத்தை மறந்து விடுகிறேன்.
+தவறான வழிகளில் பொருளைச் சேர்த்து அதைக் காப்பாற்ற நினைப்பது, பச்சை மண்ணால் செய்யப்பட்ட பாத்திரத்தில் நீரை ஊற்றி, அதைப் பாதுகாக்க நினைப்பதைப் போன்றதுதான்.
 
 **Meaning (English):**  
-Like the eyes which see not the pencil that paints it, I cannot see my husband’s fault (just) when I meet him.
+(For a minister) to protect (his king) with wealth obtained by foul means is like preserving a vessel of wet clay by filling it with water.
 
 
 ## 

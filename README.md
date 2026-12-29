@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**சலத்தால் பொருள்செய்தே மார்த்தல் பசுமண்**  
-> **கலத்துள்நீர் பெய்திரீஇ யற்று.**" — *குறள் 660*
+> "**ஈர்ங்கை விதிரார் கயவர் கொடிறுடைக்கும்**  
+> **கூன்கையர் அல்லா தவர்க்கு.**" — *குறள் 1077*
 
 </div>
 
 **பொருள்:**  
-தவறான வழிகளில் பொருளைச் சேர்த்து அதைக் காப்பாற்ற நினைப்பது, பச்சை மண்ணால் செய்யப்பட்ட பாத்திரத்தில் நீரை ஊற்றி, அதைப் பாதுகாக்க நினைப்பதைப் போன்றதுதான்.
+கையை மடக்கிக் கன்னத்தில் ஒரு குத்துவிடுகின்ற முரடர்களுக்குக் கொடுப்பார்களேயல்லாமல், ஈ.கைக் குணமில்லாத கயவர்கள் ஏழை எளியோருக்காகத் தமது எச்சில் கைகைக்கூட உதற மாட்டார்கள்.
 
 **Meaning (English):**  
-(For a minister) to protect (his king) with wealth obtained by foul means is like preserving a vessel of wet clay by filling it with water.
+The mean will not (even) shake of (what sticks to) their hands (soon after a meal) to any but those who would break their jaws with their clenched fists.
 
 
 ## 

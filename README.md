@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**ஈர்ங்கை விதிரார் கயவர் கொடிறுடைக்கும்**  
-> **கூன்கையர் அல்லா தவர்க்கு.**" — *குறள் 1077*
+> "**மனநலம் நன்குடைய ராயினும் சான்றோர்க்கு**  
+> **இனநலம் ஏமாப் புடைத்து.**" — *குறள் 458*
 
 </div>
 
 **பொருள்:**  
-கையை மடக்கிக் கன்னத்தில் ஒரு குத்துவிடுகின்ற முரடர்களுக்குக் கொடுப்பார்களேயல்லாமல், ஈ.கைக் குணமில்லாத கயவர்கள் ஏழை எளியோருக்காகத் தமது எச்சில் கைகைக்கூட உதற மாட்டார்கள்.
+மனவளம் மிக்க சான்றோராக இருப்பினும் அவர் சேர்ந்துள்ள கூட்டத்தினரைப் பொருத்தே வலிமை வந்து வாய்க்கும்.
 
 **Meaning (English):**  
-The mean will not (even) shake of (what sticks to) their hands (soon after a meal) to any but those who would break their jaws with their clenched fists.
+Although they may have great (natural) goodness of mind, yet good society will tend to strengthen it.
 
 
 ## 

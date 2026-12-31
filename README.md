@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**மனநலம் நன்குடைய ராயினும் சான்றோர்க்கு**  
-> **இனநலம் ஏமாப் புடைத்து.**" — *குறள் 458*
+> "**சுற்றத்தால் சுற்றப் படஒழுகல் செல்வந்தான்**  
+> **பெற்றத்தால் பெற்ற பயன்.**" — *குறள் 524*
 
 </div>
 
 **பொருள்:**  
-மனவளம் மிக்க சான்றோராக இருப்பினும் அவர் சேர்ந்துள்ள கூட்டத்தினரைப் பொருத்தே வலிமை வந்து வாய்க்கும்.
+தன் இனத்தார், அன்புடன் தன்னைச் சூழ்ந்து நிற்க வாழும் வாழ்க்கையே ஒருவன் பெற்ற செல்வத்தினால் கிடைத்திடும் பயனாகும்.
 
 **Meaning (English):**  
-Although they may have great (natural) goodness of mind, yet good society will tend to strengthen it.
+To live surrounded by relatives, is the advantage to be derived from the acquisition of wealth.
 
 
 ## 

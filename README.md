@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**சுற்றத்தால் சுற்றப் படஒழுகல் செல்வந்தான்**  
-> **பெற்றத்தால் பெற்ற பயன்.**" — *குறள் 524*
+> "**காமக் கடும்புனல் உய்க்கும் நாணொடு**  
+> **நல்லாண்மை என்னும் புணை.**" — *குறள் 1134*
 
 </div>
 
 **பொருள்:**  
-தன் இனத்தார், அன்புடன் தன்னைச் சூழ்ந்து நிற்க வாழும் வாழ்க்கையே ஒருவன் பெற்ற செல்வத்தினால் கிடைத்திடும் பயனாகும்.
+காதல் பெருவெள்ளமானது நாணம், நல்ல ஆண்மை எனப்படும் தோணிகளை அடித்துக்கொண்டு போய்விடும் வலிமை வாய்ந்தது.
 
 **Meaning (English):**  
-To live surrounded by relatives, is the advantage to be derived from the acquisition of wealth.
+The raft of modesty and manliness, is, alas, carried-of by the strong current of lust.
 
 
 ## 

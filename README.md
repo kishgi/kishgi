@@ -1,15 +1,15 @@
 <div align="left">
 
-> "**காமக் கடும்புனல் உய்க்கும் நாணொடு**  
-> **நல்லாண்மை என்னும் புணை.**" — *குறள் 1134*
+> "**அறம்பொருள் இன்பம் உயிரச்சம் நான்கின்**  
+> **திறந்தெரிந்து தேறப் படும்.**" — *குறள் 501*
 
 </div>
 
 **பொருள்:**  
-காதல் பெருவெள்ளமானது நாணம், நல்ல ஆண்மை எனப்படும் தோணிகளை அடித்துக்கொண்டு போய்விடும் வலிமை வாய்ந்தது.
+அறவழியில் உறுதியானவனாகவும், பொருள் வகையில் நாணயமானவனாகவும், இன்பம் தேடி மயங்காதவனாகவும், தன்னுயிருக்கு அஞ்சாதவனாகவும் இருப்பவனையே ஆய்ந்தறிந்து ஒரு பணிக்கு அமர்த்த வேண்டும்.
 
 **Meaning (English):**  
-The raft of modesty and manliness, is, alas, carried-of by the strong current of lust.
+Let (a minister) be chosen, after he has been tried by means of these four things, viz,-his virtue, (love of) money, (love of) sexual pleasure, and tear of (losing) life.
 
 
 ## 
